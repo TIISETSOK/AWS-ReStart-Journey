@@ -83,6 +83,6 @@ I am a self-motivated and analytical individual with a strong passion for Cloud 
 
 ### **Certifications in Progress**
 - **AWS Certified Cloud Practitioner** *(Currently studying)*
-- **Cloud Security Specialization** *(Long-term goal)*
+- **Cloud Data Engineer Specialization** *(Long-term goal)*
 
 ---
