@@ -11,7 +11,7 @@
 
 ## Professional Summary
 
-I am a self-motivated and analytical individual with a strong passion for Cloud Engineering and Cloud Security. I am currently enrolled in the AWS ReStart program to acquire the neccessary practical Cloud Engineering skills and Cloud Practitioner certification with a long-term goal of advancing into Cloud Security roles. I thrive in both independent and team environments, with proven ability to work under pressure and deliver quality results.
+I am a self-motivated and analytical individual with a strong passion for Cloud Engineering and Cloud Data Engineer. I am currently enrolled in the AWS ReStart program to acquire the neccessary practical Cloud Engineering skills and Cloud Practitioner certification with a long-term goal of advancing into Cloud Data Engineering roles. I thrive in both independent and team environments, with proven ability to work under pressure and deliver quality results.
 
 ---
 
@@ -39,7 +39,7 @@ I am a self-motivated and analytical individual with a strong passion for Cloud 
 - Strong verbal and written communication
 - Effective task prioritization and deadline management
 - Ability to work independently and collaboratively
-- Problem-solving and analytical thinking
+- Problem solving and analytical thinking
 - Pressure management and adaptability
 
 ---
@@ -50,12 +50,12 @@ I am a self-motivated and analytical individual with a strong passion for Cloud 
 **Cloud Security Engineering Intern in training**
 
 **Key Responsibilities & Achievements:**
--  Launched and managed AWS EC2 instances with both Linux and Windows operating systems
+- Launched and managed AWS EC2 instances with both Linux and Windows operating systems
 - Implemented secure server connectivity using SSH (Linux) and RDP (Windows)
--  Configured Security Groups with IP whitelisting for enhanced security
--  Managed authentication using AWS Key Pairs for secure login and password decryption
--  Practiced cloud resource lifecycle management (launch, stop, termination)
--  Gained hands-on experience with AWS infrastructure and security best practices
+- Configured Security Groups with IP whitelisting for enhanced security
+- Managed authentication using AWS Key Pairs for secure login and password decryption
+- Practiced cloud resource lifecycle management (launch, stop, termination)
+- Gained hands-on experience with AWS infrastructure and security best practices
 
 **Technologies Used:** AWS EC2, Security Groups, IAM, Linux, Windows Server, SSH, RDP
 
@@ -66,8 +66,8 @@ I am a self-motivated and analytical individual with a strong passion for Cloud 
 ### **Praesignis**| 2025
 **AWS ReStart**(currently ongoing)
 **Relevant Modules:**
--**Practical:** AWS Database Migration Service,Linux,Monitoring and Security,Managing Resource consumption.
--**Theoretical:**  AWS Security services, AWS Networking and Content Delivery services, AWS Storage Services
+**Practical:** AWS Database Migration Service,Linux,Monitoring and Security,Managing Resource consumption.
+**Theoretical:**  AWS Security services, AWS Networking and Content Delivery services, AWS Storage Services
 
 ### **Regenesys School of Technology** | *2024*
 **Bachelor of Science in Computer Science** *(Studies interrupted)*
